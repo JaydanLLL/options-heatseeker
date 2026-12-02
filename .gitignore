@@ -1,0 +1,11 @@
+# DO NOT PUSH, secrets inside... (API keys and passwords).
+.env
+
+# local virtual environment. machine-specific. build from requirements.txt.
+.venv/
+
+# python cache.
+__pycache__/
+
+# compiled python files.
+*.pyc
