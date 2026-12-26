@@ -1,6 +1,6 @@
 ## 001 - Use Alpaca as the options data source (2026-12-01)
 **Decision:** Pull options data from Alpaca's free API.
-**Why:** Free with more generous request limits vs alternatives. Able to all desired data for US options.
+**Why:** Free with more generous request limits vs alternatives. Able to get all desired data for US options.
 
 ## 002 - Store daily snapshots and date each value by the source (2026-12-02)
 **Decision:** Save one open interest record per contract per day, dated with the `open_interest_date` returned by the API, not the date the pipeline ran.
